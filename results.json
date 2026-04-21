@@ -1,0 +1,101 @@
+[
+  {
+    "candidate_name": "Alice Chen",
+    "score": 42,
+    "verdict": "Rejected",
+    "cosine_sim": 0.3361,
+    "keyword_coverage": 0.6,
+    "resume_completeness": 0.12,
+    "matched_keywords": [
+      "data",
+      "senior",
+      "scientist",
+      "years",
+      "python",
+      "tensorflow",
+      "pytorch",
+      "nlp",
+      "aws",
+      "gcp",
+      "sql",
+      "strong"
+    ],
+    "missing_keywords": [
+      "learning",
+      "experience",
+      "machine",
+      "deep",
+      "required",
+      "pipeline",
+      "design",
+      "communication"
+    ],
+    "explanation": "Low match. Only 12 of 20 keywords found. Core gaps: learning, experience, machine, deep, required. Not recommended at this time."
+  },
+  {
+    "candidate_name": "Carol Singh",
+    "score": 36,
+    "verdict": "Rejected",
+    "cosine_sim": 0.3154,
+    "keyword_coverage": 0.5,
+    "resume_completeness": 0.08,
+    "matched_keywords": [
+      "data",
+      "learning",
+      "years",
+      "experience",
+      "python",
+      "deep",
+      "tensorflow",
+      "nlp",
+      "aws",
+      "sql"
+    ],
+    "missing_keywords": [
+      "senior",
+      "scientist",
+      "machine",
+      "required",
+      "pytorch",
+      "pipeline",
+      "design",
+      "gcp",
+      "strong",
+      "communication"
+    ],
+    "explanation": "Low match. Only 10 of 20 keywords found. Core gaps: senior, scientist, machine, required, pytorch. Not recommended at this time."
+  },
+  {
+    "candidate_name": "Bob Martinez",
+    "score": 7,
+    "verdict": "Rejected",
+    "cosine_sim": 0.0477,
+    "keyword_coverage": 0.1,
+    "resume_completeness": 0.0667,
+    "matched_keywords": [
+      "years",
+      "python"
+    ],
+    "missing_keywords": [
+      "data",
+      "learning",
+      "senior",
+      "scientist",
+      "experience",
+      "machine",
+      "deep",
+      "required",
+      "tensorflow",
+      "pytorch",
+      "nlp",
+      "pipeline",
+      "design",
+      "aws",
+      "gcp",
+      "sql",
+      "strong",
+      "communication"
+    ],
+    "explanation": "Low match. Only 2 of 20 keywords found. Core gaps: data, learning, senior, scientist, experience. Not recommended at this time."
+  }
+]
